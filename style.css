@@ -23,6 +23,8 @@ nav{gap:clamp(16px,2.55vw,44px);font-size:15px;font-weight:540}
 .eyebrow{gap:9px;font-size:15px;color:#56505c;font-weight:540;letter-spacing:.25px}
 .eyebrow span{width:9px;height:9px;background:var(--red);border-radius:100%;box-shadow:0 0 0 4px #ff164515;margin:0 4px}
 h1{font-size:clamp(56px,6.17vw,88px);line-height:1.19;font-weight:850;letter-spacing:-.055em;margin:27px 0 36px}
+.hero h1 span{font-size:min(5vw,68px);letter-spacing:-.055em}
+.hero h1 em{margin-inline-start:.09em}
 em{display:inline-block;position:relative;color:var(--red);font-style:normal;font-size:1.1em;letter-spacing:-.068em;font-weight:790}
 em svg{position:absolute;left:1%;width:104%;bottom:-9%}
 .intro p,.bottom p{color:var(--soft);font-size:clamp(17px,1.38vw,20px);line-height:1.85}
@@ -93,6 +95,7 @@ li p{padding:0 0 17px 30px;font-size:15px}ol{margin-top:20px}footer .wrap>div:fi
 nav{gap:17px;font-size:14px}.repo,.features-link{display:none}
 .hero,.feature{display:flex;flex-direction:column}
 .hero{padding:36px 0 38px;text-align:center}.eyebrow,.actions{justify-content:center}
+.hero h1 span{font-size:min(10.8vw,64px)}
 .eyebrow{font-size:13px}h1{font-size:clamp(46px,12.2vw,72px);margin:17px 0 23px}
 .intro p{font-size:16px;max-width:100%;line-height:1.75}.wide{display:block}
 .actions{gap:22px;margin:22px 0 12px}small{font-size:11.5px}small b{padding:0}
